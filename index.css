@@ -1,0 +1,108 @@
+body {
+    background-image: url("img/LernerHouse.png");
+    /* define a imagem de fundo da página */
+    background-repeat: no-repeat;
+    /* determina que a imagem não irá se repetir */
+    background-attachment: fixed;
+    /* fixa o backgroud */
+    background-size: 100%;
+    /* com 100% a imagem ocupa a página inteira */
+    font-family: "Futura", "Century Gothic", sans-serif;
+    /* define a fonte em toda a página */
+    color: #000000;
+    /* cor da fonte */
+    margin: 75px;
+    /* controle da margem */
+}
+
+div {
+    background-color: #7f828b;
+    /* defininindo a cor da box */
+    width: 1000px;
+    /* largura */
+    height: 590px;
+    /* altura */
+    padding: 20px 25px;
+    /* espaçamento interno */
+    box-sizing: border-box;
+    /* definindo a box */
+    border-radius: 0px;
+    /* a box terá pontas retas */
+    box-shadow: 0 0 25px 5px #2e2e2e;
+    /* sombreamento da box */
+    position: fixed;
+    /* fixando a div para não scrollar */
+    right: 260px;
+    /* centralizando a div */
+}
+
+#first-p,
+#sec-p {
+    text-align: justify;
+    /* alinhamento de texto */
+    padding: 0px 30px;
+}
+
+#more {
+    text-align: left;
+    padding: 0px 1px;
+    padding-left: 30px;
+    color: #000000;
+}
+
+#visit {
+    text-align: right;
+    padding: 0px 1px;
+    color: #000000;
+}
+
+#vertical-line {
+    display: inline-block;
+    border-left: 1px solid #000000;
+    margin: 0px;
+    height: 15px;
+}
+
+#wave {
+    width: 285px;
+    height: 200px;
+    padding: 0px;
+    display: inline-block;
+    position: fixed;
+    top: 465px;
+    left: 275px;
+}
+
+#wave2 {
+    width: 285px;
+    height: 200px;
+    padding: 0px;
+    display: inline-block;
+    position: fixed;
+    top: 465px;
+    right: 260px;
+}
+
+#logo {
+    width: 90px;
+    height: 90px;
+    padding: 0px 900px;
+    display: inline-block;
+    /* renderização do objeto */
+    top: 90px;
+    /* definindo posição */
+    position: fixed;
+    opacity: 0.7;
+    /* opacidade do objeto */
+    mix-blend-mode: multiply;
+    /* utilizada para mesclar o objeto com a box */
+}
+
+h1 {
+    text-align: justify;
+}
+
+h2 {
+    text-align: center;
+    padding: 35px;
+}
